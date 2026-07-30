@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Download project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Install MSYS2 and SDL2
         uses: msys2/setup-msys2@v2
@@ -70,7 +70,7 @@ jobs:
             > Maze3D_Windows/README.txt
 
       - name: Upload Windows game
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: Maze3D_Windows
           path: Maze3D_Windows
